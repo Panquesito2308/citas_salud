@@ -1,0 +1,10 @@
+import { Router } from "express";
+import { actualizar, crear, eliminar, listar } from "../controllers/pacientesController.js";
+import { verificarToken } from "../middleware/auth.js";
+const router = Router();
+router.use(verificarToken);
+router.get("/", listar);
+router.post("/", crear);
+router.put("/:id", actualizar);
+router.delete("/:id", eliminar);
+export default router;

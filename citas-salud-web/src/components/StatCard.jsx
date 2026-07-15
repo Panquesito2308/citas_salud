@@ -1,0 +1,1 @@
+export default function StatCard({ titulo, cantidad, icono }) { return <div className="stat-card"><div><div className="value">{cantidad}</div><div className="label">{titulo}</div></div><div className="stat-icon"><i className={`bi ${icono}`}/></div></div> }
